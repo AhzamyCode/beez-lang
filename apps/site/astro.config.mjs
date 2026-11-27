@@ -35,6 +35,8 @@ export default defineConfig({
       description: "A friendly programming language for beginners that compiles to JavaScript.",
       logo: { src: "./src/assets/logo.svg" },
       favicon: "/favicon.svg",
+      social: [{ icon: "github", label: "GitHub", href: "https://github.com/AhzamyCode/beez-lang" }],
+      editLink: { baseUrl: "https://github.com/AhzamyCode/beez-lang/edit/main/apps/site/" },
       customCss: ["./src/styles/custom.css"],
       head: [{ tag: "script", attrs: { type: "module" }, content: runButtons }],
       defaultLocale: "root",

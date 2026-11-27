@@ -2,13 +2,34 @@
   "name": "beez-lang",
   "version": "0.1.0",
   "description": "Beez: a friendly programming language for beginners that compiles to JavaScript",
-  "keywords": ["beez", "programming-language", "beginners", "education", "learn-to-code", "cli"],
+  "keywords": [
+    "beez",
+    "programming-language",
+    "beginners",
+    "education",
+    "learn-to-code",
+    "cli"
+  ],
   "license": "MIT",
+  "homepage": "https://github.com/AhzamyCode/beez-lang#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AhzamyCode/beez-lang.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/AhzamyCode/beez-lang/issues"
+  },
   "type": "module",
   "bin": {
     "beez": "./bin/beez.js"
   },
-  "files": ["bin", "dist/**/*.js", "README.md", "LICENSE"],
+  "files": [
+    "bin",
+    "dist/**/*.js",
+    "README.md",
+    "LICENSE"
+  ],
   "dependencies": {
     "@beez-lang/compiler": "0.1.0"
   },

@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "build": "tsc -b packages/compiler packages/cli",
-    "test": "npm run build && node --test \"packages/compiler/test/*.test.mjs\"",
+    "test": "npm run build && node scripts/test.mjs",
     "playground": "npm run playground:build && node scripts/serve.mjs",
     "beez": "node packages/cli/bin/beez.js",
     "playground:build": "npm run build && node apps/playground/build.mjs",

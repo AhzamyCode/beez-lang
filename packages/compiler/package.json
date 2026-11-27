@@ -2,8 +2,24 @@
   "name": "@beez-lang/compiler",
   "version": "0.1.0",
   "description": "The Beez compiler: turns beginner-friendly Beez code into readable JavaScript, with friendly error messages",
-  "keywords": ["beez", "compiler", "programming-language", "beginners", "education", "transpiler"],
+  "keywords": [
+    "beez",
+    "compiler",
+    "programming-language",
+    "beginners",
+    "education",
+    "transpiler"
+  ],
   "license": "MIT",
+  "homepage": "https://github.com/AhzamyCode/beez-lang#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AhzamyCode/beez-lang.git",
+    "directory": "packages/compiler"
+  },
+  "bugs": {
+    "url": "https://github.com/AhzamyCode/beez-lang/issues"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -14,7 +30,12 @@
     },
     "./package.json": "./package.json"
   },
-  "files": ["dist/**/*.js", "dist/**/*.d.ts", "README.md", "LICENSE"],
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
   "sideEffects": false,
   "engines": {
     "node": ">=20"

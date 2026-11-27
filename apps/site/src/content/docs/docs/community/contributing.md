@@ -28,6 +28,8 @@ Every decision is tested with one question:
 ## Getting the code
 
 ```sh
+git clone https://github.com/AhzamyCode/beez-lang.git
+cd beez-lang
 npm install
 npm test             # build and run all tests
 npm run playground   # playground at http://localhost:5173

@@ -7,6 +7,8 @@ Thanks for helping! Beez is built for beginners, so the most important question 
 ## Getting started
 
 ```sh
+git clone https://github.com/AhzamyCode/beez-lang.git
+cd beez-lang
 npm install
 npm test
 ```

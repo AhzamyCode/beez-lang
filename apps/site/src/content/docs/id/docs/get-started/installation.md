@@ -60,9 +60,11 @@ Atau atur sekali untuk seterusnya dengan environment variable `BEEZ_LANG=id`.
 
 ## Pasang dari source code
 
-Kalau kamu ingin ikut mengembangkan Beez, unduh repository Beez lalu jalankan perintah ini di dalam foldernya:
+Kalau kamu ingin ikut mengembangkan Beez, ambil kodenya dari [GitHub](https://github.com/AhzamyCode/beez-lang):
 
 ```sh
+git clone https://github.com/AhzamyCode/beez-lang.git
+cd beez-lang
 npm install
 npm run build
 npx beez run examples/hello.bz

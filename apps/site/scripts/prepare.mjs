@@ -161,6 +161,8 @@ function writeErrorPages(locale, dir) {
       "---",
       `title: ${JSON.stringify(`${code}: ${msg.title}`)}`,
       `description: ${JSON.stringify(msg.title)}`,
+      // Generated from the compiler's message catalog: edit packages/compiler/src/i18n instead.
+      "editUrl: false",
       "---",
       "",
       `## ${t.example}`,
@@ -183,6 +185,7 @@ function writeErrorPages(locale, dir) {
     "---",
     `title: ${JSON.stringify(t.indexTitle)}`,
     `description: ${JSON.stringify(t.indexDesc)}`,
+    "editUrl: false",
     "---",
     "",
     t.indexIntro,

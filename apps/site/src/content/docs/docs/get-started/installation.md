@@ -50,9 +50,11 @@ npm install -g beez-lang@latest
 
 ## Install from the source code
 
-If you want to work on Beez itself, download the Beez repository and run these commands inside its folder:
+If you want to work on Beez itself, get the code from [GitHub](https://github.com/AhzamyCode/beez-lang):
 
 ```sh
+git clone https://github.com/AhzamyCode/beez-lang.git
+cd beez-lang
 npm install
 npm run build
 npx beez run examples/hello.bz

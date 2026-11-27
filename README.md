@@ -49,6 +49,8 @@ beez run hello.bz
 ## Work on Beez itself
 
 ```sh
+git clone https://github.com/AhzamyCode/beez-lang.git
+cd beez-lang
 npm install
 npm run build
 
