@@ -1,0 +1,56 @@
+{
+  "name": "beez",
+  "displayName": "Beez",
+  "description": "Beez language support: .bz file icon, syntax highlighting, brackets, comments and snippets",
+  "version": "0.1.0",
+  "publisher": "beez-lang",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://github.com/AhzamyCode/beez-lang#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AhzamyCode/beez-lang.git",
+    "directory": "editors/vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/AhzamyCode/beez-lang/issues"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Programming Languages", "Snippets"],
+  "keywords": ["beez", "bz", "beginners", "education", "learn to code"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "beez",
+        "aliases": ["Beez", "beez"],
+        "extensions": [".bz"],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/bz-light.svg",
+          "dark": "./icons/bz-dark.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "beez",
+        "scopeName": "source.beez",
+        "path": "./syntaxes/beez.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "beez",
+        "path": "./snippets/beez.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[beez]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true
+      }
+    }
+  }
+}

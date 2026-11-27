@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- page with folded corner -->
+  <path d="M60 14h104l52 52v160a16 16 0 0 1-16 16H60a16 16 0 0 1-16-16V30a16 16 0 0 1 16-16z" fill="#FFFDF5" stroke="#1F1A12" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M164 14v40a12 12 0 0 0 12 12h40z" fill="#F5E2A8" stroke="#1F1A12" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Beez hexagon -->
+  <path d="M130 84 182 114v60l-52 30-52-30v-60z" fill="#F5B700" stroke="#1F1A12" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="100" y="124" width="60" height="13" rx="6.5" fill="#1F1A12"/>
+  <rect x="100" y="151" width="60" height="13" rx="6.5" fill="#1F1A12"/>
+</svg>

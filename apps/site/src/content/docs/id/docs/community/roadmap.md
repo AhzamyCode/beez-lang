@@ -20,7 +20,7 @@ Beez dibangun per fase. Sebuah fase dimulai setelah fase sebelumnya memenuhi kri
 
 ## Fase 2: membagikan Beez (sekarang)
 
-- [ ] Terbit di npm: `npm install -g beez-lang`
+- [x] Terbit di npm: `npm install -g beez-lang`
 - [ ] Situs dokumentasi dan playground online (`/docs` dan `/play` di satu domain)
 - [x] Dokumentasi dalam Bahasa Indonesia
 - [ ] Ruang komunitas (Discord atau GitHub Discussions)
@@ -28,8 +28,11 @@ Beez dibangun per fase. Sebuah fase dimulai setelah fase sebelumnya memenuhi kri
 
 ## Fase 3: alat bantu
 
-- [ ] Extension VS Code: syntax highlighting, lalu error langsung di editor
-- [ ] Ikon file `.bz` di VS Code dan tema ikon populer
+- [x] Extension VS Code: ikon file `.bz`, syntax highlighting, snippet ([panduan](/id/docs/guides/vscode/))
+- [ ] Terbitkan extension di VS Code Marketplace
+- [ ] Error langsung di editor
+- [x] Desain ikon file `.bz` (SVG, PNG, `.ico`, `.icns`)
+- [ ] Ikon Beez di tema ikon populer (Material Icon Theme, vscode-icons)
 - [ ] Installer mandiri yang tidak butuh Node.js (`bun build --compile`): `.exe` untuk Windows, `brew` untuk macOS, `install.sh` untuk Linux
 - [ ] `beez upgrade` dan `beez add <paket>`
 

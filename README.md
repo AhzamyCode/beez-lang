@@ -134,7 +134,8 @@ beez/
 │   ├── site/          docs + landing page (Astro Starlight), playground served at /play
 │   └── playground/    online playground (static site)
 ├── editors/
-│   └── vscode/        Beez syntax grammar (used by the docs; VS Code extension in phase 3)
+│   └── vscode/        VS Code extension: .bz icon, highlighting, snippets
+├── assets/brand/      logo and .bz file icon (SVG masters + PNG, .ico, .icns)
 ├── examples/          example .bz programs (tested in CI)
 ├── rfcs/              proposals for language changes
 └── scripts/           dev tools

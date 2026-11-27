@@ -16,10 +16,14 @@
     "beez": "node packages/cli/bin/beez.js",
     "playground:build": "npm run build && node apps/playground/build.mjs",
     "site:dev": "npm run build && npm run dev -w @beez-lang/site",
-    "site:build": "npm run build && npm run build -w @beez-lang/site"
+    "site:build": "npm run build && npm run build -w @beez-lang/site",
+    "icons": "node scripts/export-icons.mjs",
+    "vscode:package": "cd editors/vscode && vsce package --no-dependencies"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^24.0.0",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^5.9.0"
   },
   "engines": {

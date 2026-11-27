@@ -20,7 +20,7 @@ Beez is built in phases. A phase starts when the previous one meets its "done wh
 
 ## Phase 2: sharing Beez (now)
 
-- [ ] Publish on npm: `npm install -g beez-lang`
+- [x] Publish on npm: `npm install -g beez-lang`
 - [ ] Docs site and playground online (`/docs` and `/play` on one domain)
 - [x] Docs in Bahasa Indonesia
 - [ ] More translations
@@ -29,8 +29,11 @@ Beez is built in phases. A phase starts when the previous one meets its "done wh
 
 ## Phase 3: tools
 
-- [ ] VS Code extension: syntax highlighting, then errors right in the editor
-- [ ] `.bz` file icon in VS Code and popular icon themes
+- [x] VS Code extension: `.bz` file icon, syntax highlighting, snippets ([guide](/docs/guides/vscode/))
+- [ ] Publish the extension on the VS Code Marketplace
+- [ ] Errors right in the editor
+- [x] `.bz` file icon design (SVG, PNG, `.ico`, `.icns`)
+- [ ] Beez icon in popular icon themes (Material Icon Theme, vscode-icons)
 - [ ] Standalone installer that doesn't need Node.js (`bun build --compile`): `.exe` for Windows, `brew` for macOS, `install.sh` for Linux
 - [ ] `beez upgrade` and `beez add <package>`
 
