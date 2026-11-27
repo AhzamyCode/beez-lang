@@ -88,6 +88,8 @@ test("every English message has an Indonesian translation", () => {
   assert.deepEqual(Object.keys(id.messages).sort(), Object.keys(en.messages).sort());
   assert.ok(locales.includes("id"));
   assert.match(getMessage("E004", {}, "id").hint, /and/);
+  const missing = Object.keys(en.messages).filter((c) => en.messages[c].explain && !id.messages[c].explain);
+  assert.deepEqual(missing, [], "explain texts without an Indonesian translation");
 });
 
 test("line map points generated lines back to Beez lines", () => {

@@ -1,0 +1,21 @@
+name: Idea or feature request
+description: Suggest something new for Beez, the playground or the docs
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Changes to the **language itself** (new syntax, new behavior, new built-in functions) go through an RFC. Start here to discuss the idea; see `rfcs/README.md` for the process.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve for a beginner?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: If it's about the language, show the Beez code a learner would write.
+    validations:
+      required: true

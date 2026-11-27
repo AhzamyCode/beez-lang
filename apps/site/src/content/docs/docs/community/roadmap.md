@@ -7,7 +7,7 @@ sidebar:
 
 Beez is built in phases. A phase starts when the previous one meets its "done when" criteria. There are no target dates.
 
-## Phase 1: the core language (now)
+## Phase 1: the core language (done)
 
 - [x] Core language: variables, numbers, strings, booleans, `none`, operators, `if`, `for`, `while`, functions, lists, objects, `print`
 - [x] Compiler: lexer, parser, checker and JavaScript code generator with source maps
@@ -18,11 +18,12 @@ Beez is built in phases. A phase starts when the previous one meets its "done wh
 
 **Done when:** a beginner can write and fix their first program in the playground in under 5 minutes.
 
-## Phase 2: sharing Beez
+## Phase 2: sharing Beez (now)
 
-- [ ] Publish on npm: `npm install -g beez`
+- [ ] Publish on npm: `npm install -g beez-lang`
 - [ ] Docs site and playground online (`/docs` and `/play` on one domain)
-- [ ] More translations, starting with the docs in Bahasa Indonesia
+- [x] Docs in Bahasa Indonesia
+- [ ] More translations
 - [ ] Community space (Discord or GitHub Discussions)
 - [ ] Short videos: "build X in 60 seconds with Beez"
 

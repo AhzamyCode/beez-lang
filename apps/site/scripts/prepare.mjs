@@ -20,6 +20,8 @@ if (!existsSync(join(compilerDist, "index.js"))) {
 const load = (p) => import(pathToFileURL(join(compilerDist, p)).href);
 const { compile, formatDiagnostic, getMessage } = await load("index.js");
 const { en } = await load("i18n/en.js");
+const { id } = await load("i18n/id.js");
+const catalogs = { en, id };
 
 // Example values used when no real example program exists for an error.
 const SAMPLES = {
@@ -170,8 +172,7 @@ function writeErrorPages(locale, dir) {
     ];
     if (msg.hint) parts.push(`## ${t.fix}`, "", escapeMd(msg.hint), "");
     if (msg.explain) {
-      // `explain` texts are only written in English so far.
-      const translated = locale === "en";
+      const translated = locale === "en" || !!catalogs[locale].messages[code]?.explain;
       parts.push(`## ${t.more}`, "", (translated ? "" : t.englishOnly) + explainToMd(msg.explain), "");
     }
     writeFileSync(join(dir, `${code.toLowerCase()}.md`), parts.join("\n"));

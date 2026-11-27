@@ -35,11 +35,18 @@ error[E004]: Beez doesn't use '&&'.
 
 ## Status
 
-Beez is at **v0.1 (phase 1)**: the core language, the compiler, the `beez` CLI and an online playground. See the [roadmap](#roadmap).
+Beez is at **v0.1**: the core language, the compiler, the `beez` CLI, an online playground and a docs site. Phase 2 (sharing Beez: npm, hosting, community) is being prepared. See the [roadmap](#roadmap).
 
-## Try it
+## Install
 
-You need [Node.js](https://nodejs.org) 20 or newer (or [Bun](https://bun.sh)).
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```sh
+npm install -g beez-lang
+beez run hello.bz
+```
+
+## Work on Beez itself
 
 ```sh
 npm install
@@ -112,14 +119,14 @@ The full documentation (tutorial, guides, reference and every error message) liv
 | Errors | `packages/compiler/src/errors.ts`, `i18n/` | `^^^` markers, hints, error codes; English and Indonesian |
 | Runtime errors | `packages/compiler/src/runtime-errors.ts` | Turns JavaScript errors into Beez errors on the right Beez line |
 
-The compiler has no dependencies and runs in Node, Bun and the browser. It is a library (`@beez/compiler`) shared by the CLI and the playground.
+The compiler has no dependencies and runs in Node, Bun and the browser. It is a library (`@beez-lang/compiler`) shared by the CLI and the playground.
 
 ## Repository
 
 ```
 beez/
 ├── packages/
-│   ├── compiler/      @beez/compiler — lexer, parser, checker, codegen, errors
+│   ├── compiler/      @beez-lang/compiler — lexer, parser, checker, codegen, errors
 │   └── cli/           beez run, build, new, explain
 ├── apps/
 │   ├── site/          docs + landing page (Astro Starlight), playground served at /play
@@ -155,12 +162,19 @@ Error messages and program outputs are snapshot-tested: each file in `packages/c
 
 ## Roadmap
 
-1. **Phase 1 (now):** core language, compiler, CLI `run`/`build`, playground, friendly errors (en + id).
-2. **Phase 2:** npm package, docs site (`/docs`), community, `beez new` templates.
+1. **Phase 1 (done):** core language, compiler, CLI, playground, docs site, friendly errors (en + id).
+2. **Phase 2 (now):** publish on npm (`beez-lang`), host the docs and playground, community, Indonesian docs. See [RELEASING.md](RELEASING.md).
 3. **Phase 3:** VS Code extension, standalone installer (`bun build --compile`).
 4. **Phase 4:** `beez/web` (backend) and `beez/ui` (frontend tags, `state`).
 5. **Phase 5:** fullstack `beez dev`.
 6. **Phase 6:** `beez/native` for Android and iOS.
+
+## Community
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security](SECURITY.md)
+- [Language changes (RFCs)](rfcs/README.md)
 
 ## License
 

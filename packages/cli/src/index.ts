@@ -11,7 +11,7 @@ import {
   VERSION,
   type Diagnostic,
   type SourcePos,
-} from "@beez/compiler";
+} from "@beez-lang/compiler";
 
 // ------------------------------------------------------------------ setup
 const argv = process.argv.slice(2);

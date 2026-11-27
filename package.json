@@ -15,8 +15,8 @@
     "playground": "npm run playground:build && node scripts/serve.mjs",
     "beez": "node packages/cli/bin/beez.js",
     "playground:build": "npm run build && node apps/playground/build.mjs",
-    "site:dev": "npm run build && npm run dev -w @beez/site",
-    "site:build": "npm run build && npm run build -w @beez/site"
+    "site:dev": "npm run build && npm run dev -w @beez-lang/site",
+    "site:build": "npm run build && npm run build -w @beez-lang/site"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

@@ -1,14 +1,21 @@
 {
-  "name": "beez",
+  "name": "beez-lang",
   "version": "0.1.0",
-  "description": "Command line tool for the Beez programming language",
+  "description": "Beez: a friendly programming language for beginners that compiles to JavaScript",
+  "keywords": ["beez", "programming-language", "beginners", "education", "learn-to-code", "cli"],
   "license": "MIT",
   "type": "module",
   "bin": {
     "beez": "./bin/beez.js"
   },
-  "files": ["bin", "dist"],
+  "files": ["bin", "dist/**/*.js", "README.md", "LICENSE"],
   "dependencies": {
-    "@beez/compiler": "0.1.0"
+    "@beez-lang/compiler": "0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

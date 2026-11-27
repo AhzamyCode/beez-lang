@@ -1,7 +1,8 @@
 {
-  "name": "@beez/compiler",
+  "name": "@beez-lang/compiler",
   "version": "0.1.0",
-  "description": "The Beez compiler: lexer, parser, checker and JavaScript code generator",
+  "description": "The Beez compiler: turns beginner-friendly Beez code into readable JavaScript, with friendly error messages",
+  "keywords": ["beez", "compiler", "programming-language", "beginners", "education", "transpiler"],
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -10,7 +11,15 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
-  "files": ["dist"]
+  "files": ["dist/**/*.js", "dist/**/*.d.ts", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

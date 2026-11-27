@@ -26,24 +26,26 @@ Kalau muncul nomor versi seperti `v24.1.0`, kamu siap.
 Installer mandiri yang tidak butuh Node.js (`.exe` untuk Windows, `brew` untuk macOS, `install.sh` untuk Linux) direncanakan untuk versi berikutnya. Lihat [roadmap](/docs/community/roadmap/).
 :::
 
-## Pasang dari source code
-
-Beez v0.1 belum diterbitkan di npm. Untuk sekarang, unduh repository Beez lalu jalankan perintah ini di dalam foldernya:
+## Pasang Beez
 
 ```sh
-npm install
-npm run build
+npm install -g beez-lang
 ```
 
-Sekarang kamu bisa menjalankan program Beez dengan `npx beez`:
+Perintah ini memasang perintah `beez` di komputermu. Cek apakah sudah jalan:
 
 ```sh
-npx beez run examples/hello.bz
+beez --version
 ```
 
-```text title="Output"
-Hello, world!
-Nice to meet you, Budi!
+:::note[Kenapa "beez-lang"?]
+Nama `beez` di npm sudah dipakai proyek lain, jadi paketnya bernama `beez-lang`. Perintah yang kamu ketik tetap `beez`.
+:::
+
+## Memperbarui
+
+```sh
+npm install -g beez-lang@latest
 ```
 
 ## Pesan error dalam Bahasa Indonesia
@@ -51,9 +53,19 @@ Nice to meet you, Budi!
 Tambahkan `--lang id`:
 
 ```sh
-npx beez run program.bz --lang id
+beez run program.bz --lang id
 ```
 
 Atau atur sekali untuk seterusnya dengan environment variable `BEEZ_LANG=id`.
+
+## Pasang dari source code
+
+Kalau kamu ingin ikut mengembangkan Beez, unduh repository Beez lalu jalankan perintah ini di dalam foldernya:
+
+```sh
+npm install
+npm run build
+npx beez run examples/hello.bz
+```
 
 Berikutnya: tulis [program pertamamu](/id/docs/get-started/first-program/).

@@ -37,7 +37,7 @@ npm run site:dev     # this docs site
 The repository is one monorepo:
 
 ```
-packages/compiler/   @beez/compiler: lexer, parser, checker, code generator, errors
+packages/compiler/   @beez-lang/compiler: lexer, parser, checker, code generator, errors
 packages/cli/        the beez command
 apps/playground/     the online playground
 apps/site/           this website

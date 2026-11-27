@@ -1,0 +1,38 @@
+name: Bug report
+description: Beez does something wrong (wrong output, a crash, a wrong line in an error)
+labels: ["bug"]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: Beez code
+      description: The smallest program that shows the bug.
+      render: beez
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the output or error message.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you run it?
+      options: ["Playground", "beez CLI with Node.js", "beez CLI with Bun", "Other"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Beez version
+      description: Output of `beez --version`

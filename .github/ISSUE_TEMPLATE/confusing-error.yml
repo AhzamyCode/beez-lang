@@ -1,0 +1,40 @@
+name: Confusing error message
+description: An error message didn't help you (or a learner) fix the problem
+labels: ["error-message"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Error messages are the most important feature of Beez. Thank you for helping make them better!
+  - type: textarea
+    id: code
+    attributes:
+      label: The Beez code
+      description: The smallest piece of code that shows the error.
+      render: beez
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: The error message Beez showed
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What was confusing?
+      description: What did you (or the learner) think it meant? What did you try?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: A better message (optional)
+      description: How would you write it?
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Error language
+      options: ["English", "Bahasa Indonesia", "Other"]

@@ -142,3 +142,38 @@ export const id: Catalog = {
     R999: { title: (p) => `${p.message}` },
   },
 };
+
+// Long explanations shown by `beez explain` and on the docs error pages.
+// Lines indented with two spaces are code examples.
+const explanations: Record<string, string> = {
+  E002:
+    'Teks (string) diawali " dan diakhiri ". Kalau tanda kutip penutupnya hilang, Beez tidak tahu di mana teksnya berhenti.\n\n  name = "Budi     // salah\n  name = "Budi"    // benar',
+  E003:
+    "Di JavaScript dan banyak bahasa lain, ';' mengakhiri perintah. Di Beez, baris baru yang mengakhiri perintah, jadi ';' tidak diperlukan.\n\n  x = 5;   // salah\n  x = 5    // benar",
+  E004:
+    "Beez memakai kata untuk logika, supaya kode terbaca seperti kalimat.\n\n  if age > 12 && age < 20 { }    // salah\n  if age > 12 and age < 20 { }   // benar\n\nSaat nanti pindah ke JavaScript, 'and' menjadi '&&'.",
+  E005:
+    "Beez memakai kata untuk logika.\n\n  if day == \"sat\" || day == \"sun\" { }    // salah\n  if day == \"sat\" or day == \"sun\" { }   // benar",
+  E006: "  if !ready { }     // salah\n  if not ready { }  // benar\n\nUntuk mengecek dua nilai berbeda, pakai '!='.",
+  E007:
+    "JavaScript punya '==' dan '===', dan itu membingungkan banyak pemula. Beez hanya punya '==', dan tidak pernah mengubah tipe: 5 == \"5\" hasilnya false.",
+  E012:
+    "Di dalam teks, {...} memasukkan sebuah nilai:\n\n  print(\"Halo, {name}!\")\n\nKalau kamu ingin karakter kurung kurawal itu sendiri, tulis \\{ dan \\}.",
+  E021:
+    "Python memakai ':' dan indentasi untuk membuat blok. Beez memakai kurung kurawal, supaya awal dan akhir blok mudah terlihat.\n\n  if x > 5:      // salah\n  if x > 5 {     // benar\n    print(x)\n  }",
+  E023:
+    "Setiap '{' butuh pasangan '}'. Tips: saat mengetik '{', langsung ketik juga '}', lalu tulis kodenya di antara keduanya.",
+  E025:
+    "JavaScript punya tiga cara membuat variabel: let, const, dan var. Beez hanya punya satu: tulis nama, '=', lalu nilainya.\n\n  let age = 17   // salah\n  age = 17       // benar",
+  E032: "  if age = 17 { }    // salah: ini mencoba memberi nilai baru ke age\n  if age == 17 { }   // benar: ini mengecek nilainya",
+  E037:
+    "Beez mengulang sebuah range atau list. Tidak ada pengaturan penghitung seperti di JavaScript atau C.\n\n  for i in 1..5 { print(i) }          // 1, 2, 3, 4, 5\n  for fruit in fruits { print(fruit) }",
+  E050:
+    "Kamu memakai nama yang belum pernah dilihat Beez. Biasanya ini salah ketik, atau variabelnya baru diberi nilai di bagian bawah file.\n\n  print(nmae)    // salah ketik\n  print(name)    // benar",
+  E051: "JavaScript punya null dan undefined. Beez hanya punya satu nilai kosong: none.",
+  E055:
+    "Di dalam fungsi, memberi nilai ke sebuah nama membuat variabel lokal baru. Variabel di luar fungsi tidak berubah.\n\n  total = 0\n  fn addOne() {\n    total = total + 1   // error: total lokal belum punya nilai\n  }\n\nSebaiknya, kembalikan nilai baru:\n\n  fn addOne(n) {\n    return n + 1\n  }\n  total = addOne(total)",
+  R001:
+    "Beez tidak pernah mengubah tipe diam-diam. \"5\" + 1 adalah error, bukan \"51\".\n\n  print(\"Umur: \" + age)    // error kalau age berupa angka\n  print(\"Umur: {age}\")     // benar",
+};
+for (const [code, text] of Object.entries(explanations)) id.messages[code].explain = text;
