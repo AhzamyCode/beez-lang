@@ -1,0 +1,31 @@
+// Lists, objects and functions together
+students = [
+  { name: "Ani", score: 88 },
+  { name: "Budi", score: 72 },
+  { name: "Citra", score: 95 },
+]
+
+fn grade(score) {
+  if score >= 90 {
+    return "A"
+  } else if score >= 80 {
+    return "B"
+  } else if score >= 70 {
+    return "C"
+  }
+  return "D"
+}
+
+total = 0
+best = students[0]
+
+for s in students {
+  print("{s.name}: {s.score} ({grade(s.score)})")
+  total += s.score
+  if s.score > best.score {
+    best = s
+  }
+}
+
+print("Average: {total / len(students)}")
+print("Best student: {best.name}")

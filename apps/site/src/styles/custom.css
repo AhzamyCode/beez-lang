@@ -1,0 +1,32 @@
+/* Beez honey accent */
+:root {
+  --sl-color-accent-low: #3a2c00;
+  --sl-color-accent: #d99b00;
+  --sl-color-accent-high: #ffe08a;
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #fff1c2;
+  --sl-color-accent: #a87500;
+  --sl-color-accent-high: #4a3400;
+}
+
+/* "Run in playground" link under each Beez code block */
+.beez-run {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: var(--sl-text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--sl-color-accent-high);
+  background: var(--sl-color-accent-low);
+  border-radius: 0.4rem;
+  padding: 0.15rem 0.6rem;
+}
+.beez-run:hover {
+  text-decoration: underline;
+}
+
+/* Error message examples */
+.sl-markdown-content pre[data-language="text"] {
+  white-space: pre;
+}

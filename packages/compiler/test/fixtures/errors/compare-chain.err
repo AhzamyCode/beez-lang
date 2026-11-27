@@ -1,0 +1,8 @@
+error[E038]: Comparisons can't be chained like this.
+ --> compare-chain.bz:2:10
+  |
+2 | if 1 < x < 10 {
+  |          ^
+  = hint: Write it with 'and': 1 < x and x < 10
+  = learn more: beez explain E038
+

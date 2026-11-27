@@ -1,0 +1,23 @@
+// A small shopping cart
+cart = []
+
+fn addItem(name, price, qty) {
+  cart.push({ name: name, price: price, qty: qty })
+}
+
+addItem("Pencil", 2_000, 3)
+addItem("Notebook", 12_500, 2)
+addItem("Eraser", 1_500, 1)
+
+total = 0
+for item in cart {
+  subtotal = item.price * item.qty
+  print("{item.qty} x {item.name} = {subtotal}")
+  total += subtotal
+}
+
+print("Total: {total}")
+
+if total > 30_000 {
+  print("You get free shipping!")
+}

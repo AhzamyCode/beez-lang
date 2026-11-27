@@ -1,0 +1,8 @@
+error[E028]: 'return' can only be used inside a function.
+ --> return-outside.bz:2:1
+  |
+2 | return x
+  | ^^^^^^
+  = hint: Move this code into a function made with 'fn', or remove 'return'.
+  = learn more: beez explain E028
+

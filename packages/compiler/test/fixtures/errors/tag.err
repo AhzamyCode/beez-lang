@@ -1,0 +1,8 @@
+error[E036]: UI tags like <div> are not available yet.
+ --> tag.bz:1:1
+  |
+1 | <div>Hello</div>
+  | ^^^^
+  = hint: Tags come with beez/ui in a later version of Beez.
+  = learn more: beez explain E036
+

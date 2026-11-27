@@ -1,0 +1,8 @@
+error[E055]: 'total' is used before it gets a value in this function.
+ --> local.bz:3:11
+  |
+3 |   total = total + 1
+  |           ^^^^^
+  = hint: Because this function gives 'total' a value, 'total' is a new local variable here. Use a different name, or pass the outer value in as a parameter.
+  = learn more: beez explain E055
+

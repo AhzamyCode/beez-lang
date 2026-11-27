@@ -1,0 +1,53 @@
+---
+title: Beez
+description: Bahasa pemrograman yang ramah untuk pemula. Mudah dibaca seperti Python, jalan di mana pun JavaScript jalan, dan menjelaskan setiap error.
+template: splash
+hero:
+  tagline: Bahasa pemrograman pertama yang ramah. Mudah dibaca seperti Python, jalan di mana pun JavaScript jalan, dan menjelaskan setiap error dengan bahasa yang jelas.
+  image:
+    file: ../../../assets/logo.svg
+  actions:
+    - text: Mulai belajar
+      link: /id/docs/get-started/introduction/
+      icon: right-arrow
+    - text: Buka playground
+      link: /play/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+```beez
+nama = "Budi"
+umur = 17
+
+if umur >= 17 and nama != "" {
+  print("Halo, {nama}! Kamu sudah bisa ikut pemilu.")
+}
+
+for i in 1..3 {
+  print("Beez seru x{i}")
+}
+```
+
+<CardGrid>
+  <Card title="Error yang mengajar" icon="comment">
+    Setiap error menunjuk lokasi persisnya, menjelaskan artinya, dan memberi cara memperbaikinya. Tulis `&&`, dan Beez menjawab: pakai kata `and`.
+  </Card>
+  <Card title="Satu cara untuk satu hal" icon="approve-check">
+    Tidak ada `let`/`const`/`var`, tidak ada `==` vs `===`, tidak ada `null` vs `undefined`. Lebih sedikit simbol yang harus diingat.
+  </Card>
+  <Card title="Mulai dalam hitungan detik" icon="rocket">
+    [Playground](/play/) jalan di browser. Tanpa instalasi, cocok untuk kelas dan laptop sekolah.
+  </Card>
+  <Card title="Jembatan ke JavaScript" icon="seti:javascript">
+    Lihat kode Beez berdampingan dengan JavaScript hasilnya. Kamu belajar membaca JS sambil belajar coding.
+  </Card>
+  <Card title="Paket npm sungguhan" icon="puzzle">
+    Program Beez bisa memakai paket npm apa pun, dan jalan di browser maupun server.
+  </Card>
+  <Card title="Open source" icon="open-book">
+    Gratis dengan lisensi MIT. Dibangun terbuka, dengan roadmap publik dan proses RFC untuk perubahan bahasa.
+  </Card>
+</CardGrid>

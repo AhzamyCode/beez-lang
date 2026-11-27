@@ -1,0 +1,8 @@
+
+runtime error[R008]: Can't read '.name' because the value is none.
+ --> none.bz:2:1
+  |
+2 | print(user.name)
+  | ^^^^^^^^^^^^^^^^
+  = hint: Check that the variable has a value before using '.'
+  = learn more: beez explain R008

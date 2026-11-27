@@ -1,0 +1,28 @@
+{
+  "name": "beez-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Beez — a beginner-friendly programming language that compiles to JavaScript",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/site"
+  ],
+  "scripts": {
+    "build": "tsc -b packages/compiler packages/cli",
+    "test": "npm run build && node --test \"packages/compiler/test/*.test.mjs\"",
+    "playground": "npm run playground:build && node scripts/serve.mjs",
+    "beez": "node packages/cli/bin/beez.js",
+    "playground:build": "npm run build && node apps/playground/build.mjs",
+    "site:dev": "npm run build && npm run dev -w @beez/site",
+    "site:build": "npm run build && npm run build -w @beez/site"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

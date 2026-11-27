@@ -1,0 +1,8 @@
+error[E056]: 'greet' needs 1 argument, but got 2.
+ --> arity.bz:4:1
+  |
+4 | greet("a", "b")
+  | ^^^^^
+  = hint: It is defined as: fn greet(n)
+  = learn more: beez explain E056
+

@@ -1,0 +1,4 @@
+total = 0
+fn addOne() {
+  total = total + 1
+}

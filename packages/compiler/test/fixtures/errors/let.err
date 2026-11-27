@@ -1,0 +1,8 @@
+error[E025]: Beez doesn't need 'let'.
+ --> let.bz:1:1
+  |
+1 | let x = 5
+  | ^^^
+  = hint: Just write: x = value
+  = learn more: beez explain E025
+

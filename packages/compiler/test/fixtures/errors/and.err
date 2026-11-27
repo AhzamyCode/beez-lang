@@ -1,0 +1,8 @@
+error[E004]: Beez doesn't use '&&'.
+ --> and.bz:3:10
+  |
+3 | if a > 0 && b > 0 {
+  |          ^^
+  = hint: Use the word 'and' instead.
+  = learn more: beez explain E004
+

@@ -1,0 +1,8 @@
+
+runtime error[R004]: Position 5 is outside the list (it has 2 items).
+ --> idx.bz:2:1
+  |
+2 | print(fruits[5])
+  | ^^^^^^^^^^^^^^^^
+  = hint: Positions start at 0, so the last item is at 1.
+  = learn more: beez explain R004

@@ -1,0 +1,59 @@
+---
+title: Instalasi
+description: Pasang Beez di komputermu, atau pakai playground online tanpa instalasi.
+---
+
+:::tip[Tidak perlu instalasi]
+Kamu bisa mempelajari seluruh Beez di [playground](/play/), langsung di browser. Pasang Beez kalau kamu ingin bekerja dengan file di komputermu sendiri.
+:::
+
+## Yang dibutuhkan
+
+Beez jalan di atas runtime JavaScript. Kamu butuh salah satu:
+
+- [Node.js](https://nodejs.org) versi 20 atau lebih baru, atau
+- [Bun](https://bun.sh)
+
+Untuk mengecek Node.js sudah terpasang, buka terminal dan ketik:
+
+```sh
+node --version
+```
+
+Kalau muncul nomor versi seperti `v24.1.0`, kamu siap.
+
+:::note[Menyusul]
+Installer mandiri yang tidak butuh Node.js (`.exe` untuk Windows, `brew` untuk macOS, `install.sh` untuk Linux) direncanakan untuk versi berikutnya. Lihat [roadmap](/docs/community/roadmap/).
+:::
+
+## Pasang dari source code
+
+Beez v0.1 belum diterbitkan di npm. Untuk sekarang, unduh repository Beez lalu jalankan perintah ini di dalam foldernya:
+
+```sh
+npm install
+npm run build
+```
+
+Sekarang kamu bisa menjalankan program Beez dengan `npx beez`:
+
+```sh
+npx beez run examples/hello.bz
+```
+
+```text title="Output"
+Hello, world!
+Nice to meet you, Budi!
+```
+
+## Pesan error dalam Bahasa Indonesia
+
+Tambahkan `--lang id`:
+
+```sh
+npx beez run program.bz --lang id
+```
+
+Atau atur sekali untuk seterusnya dengan environment variable `BEEZ_LANG=id`.
+
+Berikutnya: tulis [program pertamamu](/id/docs/get-started/first-program/).

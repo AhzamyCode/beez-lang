@@ -1,0 +1,8 @@
+
+runtime error[R003]: Can't divide by zero.
+ --> div-zero.bz:2:3
+  |
+2 |   return total / count
+  |   ^^^^^^^^^^^^^^^^^^^^
+  = hint: Check that the number on the right side is not 0.
+  = learn more: beez explain R003

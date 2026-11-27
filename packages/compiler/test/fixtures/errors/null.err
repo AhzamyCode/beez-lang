@@ -1,0 +1,8 @@
+error[E051]: Beez uses 'none' instead of 'null'.
+ --> null.bz:1:10
+  |
+1 | result = null
+  |          ^^^^
+  = hint: Write: result = none
+  = learn more: beez explain E051
+

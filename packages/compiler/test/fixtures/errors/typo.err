@@ -1,0 +1,8 @@
+error[E050]: I don't know what 'nmae' is.
+ --> typo.bz:2:7
+  |
+2 | print(nmae)
+  |       ^^^^
+  = hint: Did you mean 'name'?
+  = learn more: beez explain E050
+

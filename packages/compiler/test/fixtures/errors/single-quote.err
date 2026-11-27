@@ -1,0 +1,8 @@
+error[E009]: Beez uses double quotes for text.
+ --> single-quote.bz:1:8
+  |
+1 | name = 'Budi'
+  |        ^
+  = hint: Write "hello" instead of 'hello'.
+  = learn more: beez explain E009
+

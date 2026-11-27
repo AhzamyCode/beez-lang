@@ -1,0 +1,8 @@
+error[E037]: Beez 'for' loops are written differently.
+ --> c-for.bz:1:1
+  |
+1 | for (i = 0; i < 10; i++) {
+  | ^^^
+  = hint: Write: for i in 1..10 { }   or   for item in list { }
+  = learn more: beez explain E037
+

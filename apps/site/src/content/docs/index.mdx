@@ -1,0 +1,53 @@
+---
+title: Beez
+description: A friendly programming language for beginners. Reads like Python, runs everywhere JavaScript runs, and explains every error.
+template: splash
+hero:
+  tagline: A friendly first programming language. It reads like Python, runs everywhere JavaScript runs, and explains every error in plain words.
+  image:
+    file: ../../assets/logo.svg
+  actions:
+    - text: Start learning
+      link: /docs/get-started/introduction/
+      icon: right-arrow
+    - text: Open the playground
+      link: /play/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+```beez
+name = "Budi"
+age = 17
+
+if age >= 17 and name != "" {
+  print("Hello, {name}! You can vote.")
+}
+
+for i in 1..3 {
+  print("Beez is fun x{i}")
+}
+```
+
+<CardGrid>
+  <Card title="Errors that teach" icon="comment">
+    Every error shows the exact place, says what it means and how to fix it. Write `&&` and Beez says: use the word `and` instead.
+  </Card>
+  <Card title="One way to do one thing" icon="approve-check">
+    No `let`/`const`/`var`, no `==` vs `===`, no `null` vs `undefined`. Fewer symbols to remember.
+  </Card>
+  <Card title="Start in seconds" icon="rocket">
+    The [playground](/play/) runs in your browser. Nothing to install, great for classrooms and school laptops.
+  </Card>
+  <Card title="A bridge to JavaScript" icon="seti:javascript">
+    See your Beez code next to the JavaScript it becomes. You learn to read JS while you learn to code.
+  </Card>
+  <Card title="Real npm packages" icon="puzzle">
+    Beez programs can import any npm package. Your code runs in the browser and on the server.
+  </Card>
+  <Card title="Open source" icon="open-book">
+    Free and MIT licensed. Built in the open, with a public roadmap and an RFC process for language changes.
+  </Card>
+</CardGrid>

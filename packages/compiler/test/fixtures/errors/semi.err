@@ -1,0 +1,8 @@
+error[E003]: Beez doesn't need ';' at the end of a line.
+ --> semi.bz:1:6
+  |
+1 | x = 5;
+  |      ^
+  = hint: Just remove it. Each statement goes on its own line.
+  = learn more: beez explain E003
+

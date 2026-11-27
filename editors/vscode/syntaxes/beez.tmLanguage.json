@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "beez",
+  "displayName": "Beez",
+  "scopeName": "source.beez",
+  "fileTypes": ["bz"],
+  "patterns": [
+    { "include": "#comment" },
+    { "include": "#string" },
+    { "include": "#number" },
+    { "include": "#fn-declaration" },
+    { "include": "#keyword" },
+    { "include": "#constant" },
+    { "include": "#builtin" },
+    { "include": "#call" },
+    { "include": "#property" },
+    { "include": "#operator" }
+  ],
+  "repository": {
+    "comment": {
+      "name": "comment.line.double-slash.beez",
+      "match": "//.*$"
+    },
+    "string": {
+      "name": "string.quoted.double.beez",
+      "begin": "\"",
+      "end": "\"|$",
+      "patterns": [
+        { "name": "constant.character.escape.beez", "match": "\\\\[ntr\\\\\"{}0]" },
+        {
+          "name": "meta.interpolation.beez",
+          "begin": "\\{",
+          "end": "\\}",
+          "beginCaptures": { "0": { "name": "punctuation.section.interpolation.begin.beez" } },
+          "endCaptures": { "0": { "name": "punctuation.section.interpolation.end.beez" } },
+          "contentName": "source.beez",
+          "patterns": [{ "include": "$self" }]
+        }
+      ]
+    },
+    "number": {
+      "name": "constant.numeric.beez",
+      "match": "\\b\\d[\\d_]*(\\.\\d[\\d_]*)?\\b"
+    },
+    "fn-declaration": {
+      "match": "\\b(fn)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
+      "captures": {
+        "1": { "name": "storage.type.function.beez" },
+        "2": { "name": "entity.name.function.beez" }
+      }
+    },
+    "keyword": {
+      "patterns": [
+        { "name": "keyword.control.beez", "match": "\\b(if|else|for|in|while|break|continue|return|import|from)\\b" },
+        { "name": "keyword.operator.logical.beez", "match": "\\b(and|or|not)\\b" },
+        { "name": "storage.type.function.beez", "match": "\\bfn\\b" }
+      ]
+    },
+    "constant": {
+      "name": "constant.language.beez",
+      "match": "\\b(true|false|none)\\b"
+    },
+    "builtin": {
+      "name": "support.function.builtin.beez",
+      "match": "\\b(print|len|str|num|type)\\b(?=\\s*\\()"
+    },
+    "call": {
+      "name": "entity.name.function.beez",
+      "match": "\\b[\\p{L}_][\\p{L}\\p{N}_]*\\b(?=\\s*\\()"
+    },
+    "property": {
+      "match": "(\\.)([\\p{L}_][\\p{L}\\p{N}_]*)",
+      "captures": {
+        "1": { "name": "punctuation.accessor.beez" },
+        "2": { "name": "variable.other.property.beez" }
+      }
+    },
+    "operator": {
+      "name": "keyword.operator.beez",
+      "match": "\\.\\.|==|!=|<=|>=|\\+=|-=|[+\\-*/%=<>]"
+    }
+  }
+}

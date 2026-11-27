@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beez Playground</title>
+    <meta name="description" content="Write Beez code, click Run, see the result. No installation needed." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="./" title="Beez Playground">
+        <img src="favicon.svg" alt="" width="26" height="26" />
+        <span>Beez</span><small>playground</small>
+      </a>
+      <div class="controls">
+        <label class="select">
+          <span class="sr-only">Example</span>
+          <select id="examples" aria-label="Examples"></select>
+        </label>
+        <label class="select">
+          <span class="sr-only">Error language</span>
+          <select id="lang" aria-label="Error message language">
+            <option value="en">English errors</option>
+            <option value="id">Error Bahasa Indonesia</option>
+          </select>
+        </label>
+        <button id="share" class="ghost" type="button" title="Copy a link to this code">Share</button>
+        <button id="run" class="primary" type="button" title="Run (Ctrl+Enter)">
+          <span class="run-icon" aria-hidden="true">▶</span> <span id="run-label">Run</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="panes">
+      <section class="pane editor-pane" aria-label="Beez code">
+        <div class="pane-head">
+          <span>main.bz</span>
+          <span id="status" class="status" role="status"></span>
+        </div>
+        <div class="editor" id="editor">
+          <div class="gutter" id="gutter" aria-hidden="true"></div>
+          <div class="code-area">
+            <pre class="highlight" id="highlight" aria-hidden="true"></pre>
+            <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Beez code editor"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="pane right">
+        <div class="sub js-pane" aria-label="Generated JavaScript">
+          <div class="pane-head">
+            <span>JavaScript <small>what your Beez code becomes</small></span>
+            <label class="check"><input type="checkbox" id="show-runtime" /> runtime</label>
+          </div>
+          <pre class="output js" id="js"></pre>
+        </div>
+        <div class="sub out-pane" aria-label="Output">
+          <div class="pane-head">
+            <span>Output</span>
+            <button id="clear" class="link" type="button">clear</button>
+          </div>
+          <pre class="output console" id="output" aria-live="polite"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

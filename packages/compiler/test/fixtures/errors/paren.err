@@ -1,0 +1,8 @@
+error[E031]: This '(' is never closed.
+ --> paren.bz:1:6
+  |
+1 | print("hi"
+  |      ^
+  = hint: Add a ')'.
+  = learn more: beez explain E031
+

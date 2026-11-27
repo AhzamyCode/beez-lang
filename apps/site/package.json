@@ -1,0 +1,16 @@
+{
+  "name": "@beez/site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "prepare-site": "node scripts/prepare.mjs",
+    "dev": "npm run prepare-site && astro dev",
+    "build": "npm run prepare-site && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.13"
+  }
+}

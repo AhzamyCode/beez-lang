@@ -1,0 +1,8 @@
+error[E023]: This '{' is never closed.
+ --> unclosed-block.bz:1:16
+  |
+1 | fn greet(name) {
+  |                ^
+  = hint: Add a matching '}' at the end of the block.
+  = learn more: beez explain E023
+

@@ -1,0 +1,50 @@
+// A quick tour of Beez v0.1
+
+// Variables
+name = "Budi"
+age = 17
+balance = 1_500_000.50
+ready = false
+result = none
+
+// Functions
+fn greet(n) {
+  print("Hello, {n}!")
+}
+
+fn add(a, b) {
+  return a + b
+}
+
+greet(name)
+print("2 + 3 =", add(2, 3))
+print("Balance: {balance}")
+
+// Conditions
+if age >= 17 and name != "" {
+  print("Adult")
+} else if age >= 13 {
+  print("Teen")
+} else {
+  print("Kid")
+}
+
+// Loops
+for i in 1..5 {
+  print(i)
+}
+
+fruits = ["apple", "mango", "orange"]
+for f in fruits {
+  print(f)
+}
+
+while not ready {
+  ready = true
+}
+
+// Objects
+user = { name: "Budi", age: 17 }
+print(user.name)
+print(user)
+print(result)

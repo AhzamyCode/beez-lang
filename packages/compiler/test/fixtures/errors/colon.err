@@ -1,0 +1,8 @@
+error[E021]: Beez uses { } for blocks, not ':'.
+ --> colon.bz:1:9
+  |
+1 | if x > 5:
+  |         ^
+  = hint: Write it like this: if age >= 17 { ... }
+  = learn more: beez explain E021
+

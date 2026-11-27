@@ -1,0 +1,14 @@
+{
+  "name": "beez",
+  "version": "0.1.0",
+  "description": "Command line tool for the Beez programming language",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "beez": "./bin/beez.js"
+  },
+  "files": ["bin", "dist"],
+  "dependencies": {
+    "@beez/compiler": "0.1.0"
+  }
+}

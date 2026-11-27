@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.beez/
+*.tsbuildinfo
+apps/playground/dist/
+apps/site/dist/
+apps/site/.astro/
+apps/site/public/play/
+apps/site/src/content/docs/docs/reference/errors/
+apps/site/src/content/docs/id/docs/reference/errors/

@@ -1,0 +1,8 @@
+
+runtime error[R011]: A function called itself too many times.
+ --> infinite-recursion.bz:2:3
+  |
+2 |   return forever(n + 1)
+  |   ^^^^^^^^^^^^^^^^^^^^^
+  = hint: Check that your recursive function has a case where it stops.
+  = learn more: beez explain R011

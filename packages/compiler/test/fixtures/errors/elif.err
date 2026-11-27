@@ -1,0 +1,8 @@
+error[E027]: Beez uses 'else if', not 'elif'.
+ --> elif.bz:5:1
+  |
+5 | elif x > 1 {
+  | ^^^^
+  = hint: Write: } else if condition {
+  = learn more: beez explain E027
+

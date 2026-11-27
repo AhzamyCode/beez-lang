@@ -1,0 +1,4 @@
+fn greet(n) {
+  print(n)
+}
+greet("a", "b")

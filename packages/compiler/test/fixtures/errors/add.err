@@ -1,0 +1,8 @@
+
+runtime error[R001]: Can't add string and number.
+ --> add.bz:2:1
+  |
+2 | print("Age: " + age)
+  | ^^^^^^^^^^^^^^^^^^^^
+  = hint: To put a value inside text, use {...}: "Age: {age}"
+  = learn more: beez explain R001

@@ -1,0 +1,8 @@
+error[E032]: To compare values, use '==' instead of '='.
+ --> eq.bz:1:6
+  |
+1 | if x = 5 {
+  |      ^
+  = hint: '=' gives a value to a variable. '==' checks whether two values are equal.
+  = learn more: beez explain E032
+

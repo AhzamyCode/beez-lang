@@ -1,0 +1,51 @@
+fn fact(n) {
+  if n <= 1 {
+    return 1
+  }
+  return n * fact(n - 1)
+}
+print(fact(10))
+items = []
+items.push(3)
+print(items, len(items), type(items))
+class = "7A"
+print("Class {class}")
+print(num("42") + 1)
+print("a\{b\}")
+for i in 3..1 {
+  print(i)
+}
+n = 0
+while true {
+  n += 1
+  if n > 3 {
+    break
+  }
+}
+print(n)
+x = [1, 2, 3]
+x[0] = 10
+x[-1] += 5
+print(x, x[-1])
+nums = [
+  1,
+  2,
+]
+obj = {
+  a: 1,
+  b: { c: "d" },
+}
+print(nums, obj, obj.b.c, obj["a"], obj["zzz"])
+total = 0
+for v in nums {
+  total += v
+}
+print(total, 7 / 2, 7 % 2, -total)
+shout = fn(s) {
+  return s + "!"
+}
+print(shout("hey"), shout)
+print("ok" == "ok", 1 != 2, not false or false)
+words = ["a", "b"]
+  .map(fn(w) { return w + w })
+print(words, "{len(words)} items, first {words[0]}")

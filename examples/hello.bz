@@ -1,0 +1,5 @@
+// Your first Beez program
+print("Hello, world!")
+
+name = "Budi"
+print("Nice to meet you, {name}!")
